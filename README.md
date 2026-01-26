@@ -133,11 +133,7 @@ Tools: Git, GitHub, VS Code, Windows Subsystem for Linux
       <img height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BackgroundCharacter101&layout=compact&theme=midnight-purple&hide_border=true&langs_count=8&custom_title=💻%20Language%20Distribution&card_width=400&title_color=00D9FF" />
     </td>
   </tr>
-  <tr>
-    <td width="100%" colspan=2 align=center>
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=BackgroundCharacter101&theme=midnight-purple&hide_border=true&background=0d1117&stroke=00D9FF&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" />
-    </td>
-  </tr>
+
 </table>
 
 </div>
@@ -254,7 +250,7 @@ Tools: Git, GitHub, VS Code, Windows Subsystem for Linux
       <br>
       <sub><b>Focus Areas</b></sub>
       <br>
-      <sub>System Automation • Privacy Engineering</sub>
+      <sub>System Automation • Penetration Tester</sub>
     </td>
   </tr>
 </table>
@@ -320,12 +316,12 @@ Tools: Git, GitHub, VS Code, Windows Subsystem for Linux
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/YourFriendUsername">
+      <a href="https://github.com/BackgroundCharacter101">
         <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=00D9FF" />
       </a>
     </td>
     <td align="center" width="50%">
-      <a href="mailto:friend.email@example.com">
+      <a href="mailto:backgroundcharacter101@gmail.com">
         <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=00D9FF" />
       </a>
     </td>
