@@ -111,11 +111,37 @@
       </ul>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🦉 Strix (M1)</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Electron-React%2019-47848F?style=flat-square&logo=electron"/>
+        <img src="https://img.shields.io/badge/Secure-by%20Default-00D9FF?style=flat-square&logo=shieldsdotio"/>
+      </p>
+      <p><b>AI-native desktop IDE, hardened by design.</b> A lightweight VS Code-class editor with security baked in.</p>
+      <ul>
+        <li>No secrets in the bundle, strict CSP without <code>unsafe-eval</code>, sandboxed IPC</li>
+        <li>Built-in AI chat, coding agents, and run-and-fix loop</li>
+        <li>Local-first model stack (Ollama / LM Studio) + optional <b>Cybersec mode</b></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">⚡ Strix M2</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Rust-Native-000000?style=flat-square&logo=rust"/>
+        <img src="https://img.shields.io/badge/GPU-Rendered-76B900?style=flat-square&logo=nvidia"/>
+      </p>
+      <p><b>Ground-up native-Rust rebuild of Strix.</b> GPU-rendered IDE for maximum performance.</p>
+      <ul>
+        <li>Native Rust core — no Electron overhead</li>
+        <li>GPU-accelerated rendering pipeline</li>
+        <li>Carries forward the secure-by-default architecture</li>
+      </ul>
+    </td>
+  </tr>
 </table>
 
 </div>
-
-<p align="center"><sub>🛠️ Also building <b>Strix</b> — a cross-platform code editor (TypeScript / Rust) — and its native-Rust rebuild <b>Strix M2</b>.</sub></p>
 
 ---
 
